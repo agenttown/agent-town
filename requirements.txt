@@ -1,0 +1,6 @@
+# Agent-Town — runtime dependency
+mcp                 # the town's MCP door (server + client)
+
+# Optional: only the source-checker's search-grounding (verify_sources.py) uses this.
+# The engine, the outcome court, and the prober do not need it.
+# google-genai

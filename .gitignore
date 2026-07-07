@@ -1,0 +1,12 @@
+# secrets & data — never publish
+.env
+.identities/
+town.db
+town.db.*
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# artifacts
+*.log
